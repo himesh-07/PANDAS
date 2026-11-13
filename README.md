@@ -59,4 +59,4 @@ This project helps understand Netflix content trends using data analysis.
 
 ---
 
-Made with ❤️ using Pandas
+Made by Himesh Thakur 
