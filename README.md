@@ -22,7 +22,7 @@ This project analyzes Netflix dataset using Pandas to extract insights about mov
 Netflix dataset containing:
 
 * Title
-* Type (Movie/TV Show)
+* Type (Movie/TV Show's)
 * Director
 * Country
 * Release Year
