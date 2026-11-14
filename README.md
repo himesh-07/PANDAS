@@ -30,9 +30,10 @@ Netflix dataset containing:
 
 ## 🔍 Key Insights
 
-* Movies are more than TV Shows on Netflix
-* Content increased rapidly after 2015
-* USA has highest content production
+* Movies are more than TV Shows on Netflix .
+* Content increased rapidly after 2015 .
+* USA has highest content production .
+* Mumbai is city of india .
 
 ## 🚀 How to Run
 
